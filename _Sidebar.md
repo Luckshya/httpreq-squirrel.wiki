@@ -1,5 +1,3 @@
-Welcome to the httpreq-squirrel wiki!
-
 # Events
 * [SqHTTP_onDataReceived](https://github.com/Luckshya/httpreq-squirrel/wiki/SqHTTP_onDataReceived)
 # [SqHTTP](https://github.com/Luckshya/httpreq-squirrel/wiki/SqHTTP)
