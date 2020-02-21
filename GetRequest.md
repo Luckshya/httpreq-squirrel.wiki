@@ -15,3 +15,4 @@ Creates and returns an instance to class `SqHTTP.GetRequest`
 ### Methods
 * [setURL](https://github.com/Luckshya/httpreq-squirrel/wiki/GetRequest_setURL)
 * [setTag](https://github.com/Luckshya/httpreq-squirrel/wiki/GetRequest_setTag)
+* [sendGet](https://github.com/Luckshya/httpreq-squirrel/wiki/GetRequest_sendGet)
