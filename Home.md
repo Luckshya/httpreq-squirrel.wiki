@@ -5,6 +5,6 @@ Welcome to the httpreq-squirrel wiki!
 # [SqHTTP](https://github.com/Luckshya/httpreq-squirrel/wiki/SqHTTP)
 ## [GetRequest](https://github.com/Luckshya/httpreq-squirrel/wiki/GetRequest)
 * [setURL](https://github.com/Luckshya/httpreq-squirrel/wiki/GetRequest_setURL)
-* [setTag](https://github.com/Luckshya/httpreq-squirrel/wiki/GetRequest_setURL)
+* [setTag](https://github.com/Luckshya/httpreq-squirrel/wiki/GetRequest_setTag)
 
 ### [Example Code](https://github.com/Luckshya/httpreq-squirrel/wiki/Example-Code)
