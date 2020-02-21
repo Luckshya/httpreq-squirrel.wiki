@@ -1,4 +1,4 @@
-# Event [onDiscord_Ready](https://github.com/Luckshya/httpreq-squirrel/wiki/SqHTTP_onDataReceived)
+# Event [SqHTTP_onDataReceived](https://github.com/Luckshya/httpreq-squirrel/wiki/SqHTTP_onDataReceived)
 
 ```squirrel
 function SqHTTP_onDataReceived(tag, url, statusCode, response);
