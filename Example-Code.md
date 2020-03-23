@@ -7,7 +7,7 @@ request.setTag("tag here");
 request.sendGet();
 
 // Event callback
-function HTTP_onDataReceived(tag, url, statusCode, response)
+function HTTP_OnResponse(tag, url, statusCode, response)
 {
 	print("Data received for request with tag " + tag);
 }
