@@ -1,5 +1,5 @@
 # Events
-* [HTTP_onDataReceived](https://github.com/Luckshya/httpreq-squirrel/wiki/HTTP_onDataReceived)
+* [HTTP_OnResponse](https://github.com/Luckshya/httpreq-squirrel/wiki/HTTP_OnResponse)
 # [SqHTTP](https://github.com/Luckshya/httpreq-squirrel/wiki/SqHTTP)
 ## [GetRequest](https://github.com/Luckshya/httpreq-squirrel/wiki/GetRequest)
 * [setURL](https://github.com/Luckshya/httpreq-squirrel/wiki/GetRequest_setURL)
